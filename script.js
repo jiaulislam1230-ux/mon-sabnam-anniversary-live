@@ -42,14 +42,14 @@ style.textContent = `
 document.head.appendChild(style);
 
 const messages = [
-  "Sabnam, from the day you became part of my life, every ordinary moment started feeling extraordinary.",
-  "Thank you for your patience, your smile, and the warmth you bring to every single day.",
-  "Three years with you are more precious than a lifetime of ordinary days.",
-  "No matter how difficult the road gets, I want every turn of it with you.",
-  "Your laughter is my favorite sound, and your happiness has become one of my greatest wishes.",
-  "We have shared so much already, yet I feel my favorite memories with you are still waiting to happen.",
-  "I promise to keep choosing you—on the easy days, the hard days, and every day between.",
-  "Happy 3rd Anniversary, my love. Here is to us, our story, and all the years still to come."
+  "Sabnam, jis din tum meri zindagi ka hissa bani, har aam pal khaas lagne laga.",
+  "Tumhare sabr, tumhari muskaan aur har din tumhari warmth ke liye thank you.",
+  "Tumhare saath teen saal, aam saalon ki poori zindagi se bhi zyada keemti hain.",
+  "Raasta kitna bhi mushkil ho, mujhe har mod par sirf tumhara saath chahiye.",
+  "Tumhari hansi meri sabse pasandida awaaz hai, aur tumhari khushi meri sabse pyaari dua.",
+  "Humne ab tak bahut kuch saath dekha hai, par meri sabse khoobsurat yaadein tumhare saath abhi baaki hain.",
+  "Main tumhe har din chunta rahunga—aasaan din ho ya mushkil din.",
+  "Happy 3rd Anniversary, meri jaan. Humare naam, hamari kahani aur aane wale saalon ke naam."
 ];
 
 let messageIndex = 0;
@@ -81,7 +81,7 @@ document.getElementById("replyForm").addEventListener("submit", (event) => {
   if (!text) return;
 
   const replyStatus = document.getElementById("replyStatus");
-  replyStatus.textContent = "Your reply has been saved with love ♥";
+  replyStatus.textContent = "Tumhara reply mohabbat ke saath save ho gaya ♥";
   localStorage.setItem("monSabnamAnniversaryReply", text);
   event.currentTarget.reset();
 });
